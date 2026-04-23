@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="API/MovieAppAPI.csproj" />
+  <Project Path="Software/MovieAppSoftware.csproj" Id="c6631d7e-dd76-4de2-b198-7aa6ab4776d8" />
+</Solution>

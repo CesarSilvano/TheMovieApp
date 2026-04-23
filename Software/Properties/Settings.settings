@@ -1,0 +1,9 @@
+﻿<?xml version='1.0' encoding='utf-8'?>
+<SettingsFile xmlns="http://schemas.microsoft.com/VisualStudio/2004/01/settings" CurrentProfile="(Default)" GeneratedClassNamespace="Software.Properties" GeneratedClassName="Settings">
+  <Profiles />
+  <Settings>
+    <Setting Name="TmdbBearerToken" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJmYzEyNmJmM2YzNDNiYWM2MGZiMjU1N2E0MGFlNzNhYSIsIm5iZiI6MTc3Njc5NjYyMy43NjMsInN1YiI6IjY5ZTdjM2NmNTIwODg1YzBjZGExY2UyNyIsInNjb3BlcyI6WyJhcGlfcmVhZCJdLCJ2ZXJzaW9uIjoxfQ.IM0SefnNgMu-nYGF_dGCSMR_YwyfKrcCtpodx1ahwow</Value>
+    </Setting>
+  </Settings>
+</SettingsFile>
